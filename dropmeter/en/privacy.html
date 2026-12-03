@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dropmeter Privacy Policy</title>
-<meta name="description" content="The dropmeter app collects no personal data. What happens on your iPhone and on this website.">
+<meta name="description" content="What stays on your iPhone, what Firebase Analytics and RevenueCat receive, and what happens on this website.">
 <link rel="canonical" href="https://nisse80.github.io/dropmeter/en/privacy.html">
 <link rel="alternate" hreflang="en" href="https://nisse80.github.io/dropmeter/en/privacy.html">
 <link rel="alternate" hreflang="de" href="https://nisse80.github.io/dropmeter/de/privacy.html">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="dropmeter">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="dropmeter Privacy Policy">
-<meta property="og:description" content="The dropmeter app collects no personal data. What happens on your iPhone and on this website.">
+<meta property="og:description" content="What stays on your iPhone, what Firebase Analytics and RevenueCat receive, and what happens on this website.">
 <meta property="og:url" content="https://nisse80.github.io/dropmeter/en/privacy.html">
 <meta property="og:image" content="https://nisse80.github.io/dropmeter/img/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="dropmeter: Measured, not modelled.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="dropmeter Privacy Policy">
-<meta name="twitter:description" content="The dropmeter app collects no personal data. What happens on your iPhone and on this website.">
+<meta name="twitter:description" content="What stays on your iPhone, what Firebase Analytics and RevenueCat receive, and what happens on this website.">
 <meta name="twitter:image" content="https://nisse80.github.io/dropmeter/img/og-en.jpg">
 <style>
 @font-face { font-family: 'Barlow'; font-weight: 400; font-display: swap; src: url('../fonts/Barlow-400.woff2') format('woff2'); }
@@ -73,14 +73,14 @@ footer p { color: var(--muted); margin: 0; }
 <body><main>
 <header class="top"><a class="home" href="../">dropmeter</a><a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a></header>
 <h1>dropmeter Privacy Policy</h1>
-<p class="meta">Last updated: November 11, 2026</p>
+<p class="meta">Last updated: December 3, 2026</p>
 <p>This policy explains what happens with your data when you use the dropmeter app for iPhone and when you visit this website.</p>
 <h2 id="controller-and-contact">Controller and contact</h2>
 <p>Nils Wolf<br>
 Erzherzog Rainer-Ring 4, 2500 Baden, Austria<br>
 <a href="mailto:nils.h.wolf@gmail.com">nils.h.wolf@gmail.com</a></p>
 <h2 id="the-short-version">The short version</h2>
-<p>The dropmeter app collects no personal data. There is no account, no server, no analytics and no tracking. Everything you enter stays on your iPhone. We receive personal data only when you write to us, and the host of this website keeps a short server log of each visit.</p>
+<p>There is no account and no dropmeter server, and nothing you enter or measure leaves your iPhone: rifles, groups, clicks, distances and conditions stay on the device. The app uses two services: Google Firebase Analytics counts which screens are opened and how far people get from the paywall to their first range card, under a random app-instance ID and without the advertising identifier; RevenueCat shows the subscription plans and manages purchases under an anonymous app user ID. Neither knows your name or e-mail address, and there is no tracking across other companies' apps or websites. We also receive personal data when you write to us, and the host of this website keeps a short server log of each visit.</p>
 <h2 id="what-stays-on-your-device">What stays on your device</h2>
 <p>Your rifles, scopes, loads, sessions, impacts, settings and computed range cards are stored only on your iPhone, in the app's own storage. We never receive them, so we do not process them.</p>
 <h2 id="sensors">Sensors</h2>
@@ -88,7 +88,17 @@ Erzherzog Rainer-Ring 4, 2500 Baden, Austria<br>
 <h2 id="exports-and-backups">Exports and backups</h2>
 <p>When you export a range card (PDF), CSV, JSON or an encrypted backup, the file is created on your iPhone and handed to the iOS share sheet. Where it goes next (Files, Mail, AirDrop, a printer) is your choice; the service you pick handles it under its own terms. If you turn on automatic backup to iCloud Drive, the encrypted backup is stored in your own iCloud account, which Apple runs under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. We cannot read it.</p>
 <h2 id="purchases">Purchases</h2>
-<p>Subscriptions are sold and billed by Apple, which acts as its own controller for the App Store and payments (<a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a>). We do not receive your name, payment details or Apple Account. The app reads the verified purchase status from StoreKit on your device to know whether your subscription is active. Legal basis: performance of the contract, Art. 6(1)(b) GDPR.</p>
+<p>Subscriptions are sold and billed by Apple, which acts as its own controller for the App Store and payments (<a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a>). We do not receive your name, payment details or Apple Account. Whether your subscription is active is decided on your device from the verified purchase status that StoreKit reports. Legal basis: performance of the contract, Art. 6(1)(b) GDPR.</p>
+<h3 id="revenuecat">RevenueCat</h3>
+<p>The paywall's plans, the purchase and RESTORE run through RevenueCat, a subscription service of RevenueCat, Inc., USA, which processes the data for us as our processor (Art. 28 GDPR). RevenueCat receives a random, anonymous app user ID created by the app, your App Store transactions and receipts (product, price, currency, purchase and renewal dates, trial and cancellation status), the storefront country, the app and iOS version, the IP address of the request, and the Firebase app-instance ID described below, so that the subscription events can reach Firebase Analytics. The app also passes Apple's AdServices attribution token; with it RevenueCat asks Apple whether the download came from an Apple Ads campaign and from which one. This uses no advertising identifier (IDFA) and needs no tracking permission. RevenueCat never receives your name, e-mail address, payment details or anything you enter in the app.</p>
+<p>We use this to show the plans that apply to you, to complete and restore purchases, and to see which plans, countries and campaigns lead to subscriptions. Legal basis: performance of the contract, Art. 6(1)(b) GDPR, for showing plans and handling purchases; our legitimate interest in understanding and improving our offer, Art. 6(1)(f) GDPR, for the statistics and the campaign attribution. RevenueCat also passes subscription events (trial started, converted, renewed, cancelled) to our Firebase Analytics under the app-instance ID described below. RevenueCat keeps the data while the subscription records are needed and as its retention rules provide. RevenueCat processes the data in the USA; the transfer rests on the EU-U.S. Data Privacy Framework where RevenueCat is certified under it, otherwise on the European Commission's standard contractual clauses (Art. 46(2)(c) GDPR). See the <a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>.</p>
+<h2 id="usage-statistics-firebase-analytics">Usage statistics (Firebase Analytics)</h2>
+<p>The app uses Google Firebase Analytics to learn which screens are used and where people stop, for example between the paywall, the first rifle, the first group and the first range card. It starts with the app. Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, processes the data for us as our processor (Art. 28 GDPR).</p>
+<p><strong>What is collected:</strong></p>
+<ul><li>a random app-instance ID that Firebase creates on the first start, and Apple's identifier for vendors (IDFV), which iOS gives every app from the same developer; neither is linked to your name, e-mail address or Apple Account</li><li>screen views, named by the screen's template only (for example “/profiles/:id”, never the rifle behind it)</li><li>a fixed list of events: paywall shown, plan tapped, purchase started and its result (purchased, cancelled, pending, failed, store unavailable), the result of a restore (restored, nothing to restore, failed, store unavailable), rifle created, group saved, range card shown, and the type of a shared export (card, turret tape, CSV, JSON); plan events carry the plan's identifier, nothing else</li><li>the subscription events RevenueCat adds (see above) and Firebase's own automatic events, such as first start, session start, app update and in-app purchase (product, price, currency)</li><li>device and app information: device model, iOS version, app version, language, and session times</li><li>an approximate location (country, region, city), which Google derives from the IP address of the request</li></ul>
+<p><strong>What is never collected:</strong> anything you measure or enter. No clicks, impacts, group centres, velocities, BC or scatter, no distances, temperatures, pressures, altitudes, wind or angles, no rifle, scope or ammunition names, no dates of your groups, no file names and no typed text. The app does not use the advertising identifier (IDFA), shows no tracking permission prompt, has ad personalisation signals turned off and does not link the data to other companies' apps or websites.</p>
+<p>Legal basis: our legitimate interest in finding out which parts of the app work and where it needs improving, Art. 6(1)(f) GDPR. The data is pseudonymous and contains nothing you measured. The data is kept as set in Google Analytics, at most 14 months, and then deleted. Google may process data in the USA; Google LLC is certified under the EU-U.S. Data Privacy Framework, so the transfer rests on the European Commission's adequacy decision (Art. 45 GDPR), and Google's standard contractual clauses also apply. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps</a> and the <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
+<p>The app has no setting to switch analytics off. You can object at any time (see “Your rights”). Because the data is not linked to your person, we cannot pick out your installation from your name or e-mail address; deleting the app removes its app-instance ID, and a new installation starts with a new one that is not connected to the old.</p>
 <h2 id="support-e-mail">Support e-mail</h2>
 <p>If you write to us (for example with “Report a problem” in Settings), we receive your e-mail address, your message and anything you attach. A mail started from the app also contains the app version, the calculation model version and the iOS version. We use it only to answer you. Legal basis: Art. 6(1)(b) GDPR where your message concerns your subscription or the use of the app, otherwise our legitimate interest in answering your question, Art. 6(1)(f) GDPR.</p>
 <p>Our mailbox is hosted by Google (Gmail), Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, which receives and stores the mails for us. Google may process data in the USA; Google LLC is certified under the EU-U.S. Data Privacy Framework. See the <a href="https://policies.google.com/privacy">Google privacy policy</a>. We delete your mail when it is no longer needed for your request, unless a statutory retention period applies.</p>
@@ -99,11 +109,11 @@ Erzherzog Rainer-Ring 4, 2500 Baden, Austria<br>
 <p>GitHub processes the data in the USA. GitHub, Inc. is certified under the EU-U.S. Data Privacy Framework, so the transfer rests on the European Commission's adequacy decision (Art. 45 GDPR). See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 <p>The website sets no cookies, has no analytics and loads nothing from other servers; the fonts are served from this site.</p>
 <h2 id="deleting-your-data">Deleting your data</h2>
-<p>Delete the app, and all data stored by it is deleted from your iPhone. Backups you exported or stored in your iCloud Drive remain under your control until you delete them.</p>
+<p>Delete the app, and all data stored by it is deleted from your iPhone. The pseudonymous data already sent to Firebase Analytics and RevenueCat is deleted as described above. Backups you exported or stored in your iCloud Drive remain under your control until you delete them.</p>
 <h2 id="children">Children</h2>
 <p>dropmeter is not directed at children.</p>
 <h2 id="your-rights">Your rights</h2>
-<p>Under the GDPR you have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). We hold no personal data about you except an e-mail you sent us; write to us for any of these rights.</p>
+<p>Under the GDPR you have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). Apart from an e-mail you sent us, we hold only the pseudonymous data described above (the app-instance ID in Firebase Analytics and the anonymous app user ID in RevenueCat), which we cannot connect to your name; if you want us to act on it, send us the details we would need to find it (Art. 11 GDPR). Write to us for any of these rights.</p>
 <p><strong>Right to object (Art. 21 GDPR):</strong> where we process your data on the basis of our legitimate interest (Art. 6(1)(f) GDPR), you can object at any time on grounds relating to your particular situation. We then stop the processing unless we can show compelling legitimate grounds or need it for legal claims.</p>
 <p>Where processing rests on your consent, you can withdraw it at any time; this does not affect processing before the withdrawal.</p>
 <p>You also have the right to lodge a complaint with a data protection supervisory authority. In Austria this is the Datenschutzbehörde, Barichgasse 40–42, 1030 Vienna, <a href="https://www.dsb.gv.at">dsb.gv.at</a>.</p>
